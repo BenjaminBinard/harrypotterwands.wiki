@@ -10,11 +10,17 @@ When you come for the first time on a new game, you must choose your wand (and y
 **Be carefull ! You can take only one wand per game ! If you loose it, you can't craft it.**
 
 Create magic book with description pictures below :
+
 Fethear of phoenix, needed in the craft of blank spell book
+
 ![fether](https://img15.hostingpics.net/pics/602044screenshot20170701162300.png)
+
 Blank spell book (it's aspen leaves, bright tree)
+
 ![magic_book](https://img15.hostingpics.net/pics/125649screenshot20170701161826.png)
+
 Magic desk
+
 ![magic_desk](https://img15.hostingpics.net/pics/415144screenshot20170701162410.png)
 
 Then put it in the desk for magic research with mese crystal. You will discover a new spell. But it's totally random, you can pick the same spell many times. 
