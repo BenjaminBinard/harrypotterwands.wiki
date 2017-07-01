@@ -4,7 +4,7 @@
 
 This mod for minetest is about Harry Potter's wands. The purpose of this mod is allow players to do pvp magic duel. There are 11 differents spell.
 
-https://img15.hostingpics.net/pics/634276screenshot20170701160533.png
+![presentation](https://img15.hostingpics.net/pics/634276screenshot20170701160533.png)
 
 ## Usage
 
