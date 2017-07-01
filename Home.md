@@ -10,6 +10,7 @@ When you come for the first time on a new game, you must choose your wand (and y
 **Be carefull ! You can take only one wand per game ! If you loose it, you can't craft it.**
 
 Create magic book with description pictures below :
+[URL=https://www.hostingpics.net/viewer.php?id=125649screenshot20170701161826.png][IMG]https://img15.hostingpics.net/thumbs/mini_125649screenshot20170701161826.png[/IMG][/URL]
 
 Then put it in the desk for magic research with mese crystal. You will discover a new spell. But it's totally random, you can pick the same spell many times. 
 
