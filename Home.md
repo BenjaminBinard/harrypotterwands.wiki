@@ -6,7 +6,8 @@ This mod for minetest is about Harry Potter's wands. The purpose of this mod is 
 
 ## Usage
 
-When you come for the first time on a new game, you must choose your wand (and your house at the same time). be carefull ! You can take only one wand per game ! If you loose it, you can't craft it.
+When you come for the first time on a new game, you must choose your wand (and your house at the same time). 
+**Be carefull ! You can take only one wand per game ! If you loose it, you can't craft it.**
 
 Create magic book with description pictures below :
 
